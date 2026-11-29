@@ -1,12 +1,12 @@
 ﻿using System;
 
-namespace SantaConsole.Models
+namespace SantaConsole.Models;
+
+/// <summary>
+/// Represents a single person who will participate in the gift exchange.
+/// </summary>
+public class Person
 {
-  /// <summary>
-  /// Represents a single person who will participate in the gift exchange.
-  /// </summary>
-  public class Person
-  {
     /// <summary>Get/sets the name of the person. Must be Unique.</summary>
     public string Name { get; set; }
     /// <summary>Get/sets the address that should receive the assignments.</summary>
@@ -17,5 +17,4 @@ namespace SantaConsole.Models
     /// All siblings or direct family members typically belong to a single group.
     /// </summary>
     public string FamilyGroupIdentifier { get; set; }
-  }
 }

@@ -2,10 +2,9 @@
 using System.Collections.Generic;
 using SantaConsole.Models;
 
-namespace SantaConsole.Services
+namespace SantaConsole.Services;
+
+public interface IStorageService
 {
-  public interface IStorageService
-  {
     void SaveResults(List<Assignment> assignments);
-  }
 }
