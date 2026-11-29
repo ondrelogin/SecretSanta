@@ -2,10 +2,9 @@
 using System.Collections.Generic;
 using SantaConsole.Models;
 
-namespace SantaConsole.Services
+namespace SantaConsole.Services;
+
+public interface IAssignmentService
 {
-  public interface IAssignmentService
-  {
     List<Assignment> AssignPeople(List<Person> source);
-  }
 }

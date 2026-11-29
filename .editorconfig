@@ -1,0 +1,49 @@
+# C# files
+[*.cs]
+
+#### Core EditorConfig Options ####
+
+# Indentation and spacing
+indent_size = 4
+indent_style = space
+tab_width = 4
+
+csharp_new_line_before_open_brace = all
+csharp_prefer_braces = when_multiline
+
+trim_trailing_whitespace = true
+insert_final_newline = false
+
+# sort usings
+
+# 'using' preferences | Preferred 'using' directive placement = Outside namespace
+csharp_using_directive_placement = outside_namespace
+
+dotnet_sort_system_directives_first = true
+
+# this. preferences
+dotnet_style_qualification_for_event = true
+dotnet_style_qualification_for_field = false
+dotnet_style_qualification_for_method = true
+dotnet_style_qualification_for_property = true
+
+# Instance fields are camelCase and start with _
+dotnet_naming_symbols.instance_fields.applicable_kinds = field
+dotnet_naming_symbols.instance_fields.applicable_accessibilities = private, protected
+
+dotnet_naming_rule.instance_fields_should_be_camel_case.severity = suggestion
+dotnet_naming_rule.instance_fields_should_be_camel_case.symbols = instance_fields
+dotnet_naming_rule.instance_fields_should_be_camel_case.style = instance_field_style
+
+# csharp new features
+csharp_style_prefer_primary_constructors = false
+
+# code block preferences | Prefer simple 'using' statement = no
+csharp_prefer_simple_using_statement = false 
+# expression preferences | Use expression body for constructors = Never
+csharp_prefer_expression_bodied_constructors = false
+
+
+# Naming styles
+dotnet_naming_style.instance_field_style.capitalization = camel_case
+dotnet_naming_style.instance_field_style.required_prefix = _
